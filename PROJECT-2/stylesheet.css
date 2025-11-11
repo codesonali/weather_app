@@ -1,0 +1,114 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*page*/
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #bdddec;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* safer than fixed 100vh on mobile */
+  padding: 20px;     /* spacing for small viewports */
+}
+
+/* Card / Container */
+.container {
+  background-color: #8ccae6;
+  padding: 22px;
+  border-radius: 10px; 
+  border: 2px solid rgba(68, 159, 165, 0.08);         /* fixed uppercase PX + value */
+  width: 100%;
+  max-width: 420px;             /* reasonable card width */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 18px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+/* Input area */
+.input-container {
+  display: flex;
+  gap: 12px;                    /* use gap for spacing */
+  margin-bottom: 18px;
+  align-items: center;
+}
+
+/* City input */
+input[type="text"] {
+  flex: 1;                      /* take remaining space */
+  padding: 10px 12px;
+  background-color: #ffffff;    /* lighter for readability */
+  border: 1px solid rgba(0,0,0,0.08);
+  color: #111;
+  outline: none;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* placeholder color for accessibility */
+input[type="text"]::placeholder {
+  color: rgba(0,0,0,0.45);
+}
+
+/* Button */
+button {
+  padding: 10px 14px;
+  background-color: #6200ea;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.18s ease;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  min-width: 110px;
+}
+
+/* Hover / focus states */
+button:hover {
+  background-color: #4b00c9;
+  transform: translateY(-1px);
+}
+button:focus {
+  outline: 4px solid rgba(132, 29, 235, 0.18); /* accessible focus ring */
+}
+
+/* Weather info */
+#weather-info {
+  margin-top: 14px;
+}
+#weather-info h2 {
+  margin-bottom: 8px;
+  font-size: 1.25rem;
+}
+#weather-info p {
+  margin: 4px 0;
+}
+
+/* Hidden helper class */
+.hidden {
+  display: none;
+}
+
+/* Error message */
+#error-message {
+  color: #cf461d;
+  margin-top: 14px;
+  font-weight: 600;
+}
+
+/* Responsive tweaks */
+@media (max-width: 360px) {
+  button { min-width: 90px; padding: 9px; font-size: 0.9rem; }
+  h1 { font-size: 1.25rem; }
+}
